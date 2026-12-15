@@ -610,8 +610,17 @@
     const visible = filtered.slice(0, limit);
 
     if (!visible.length) {
+      grid.style.gridTemplateColumns = "";
+      grid.style.justifyContent = "";
       grid.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:36px;color:var(--ink-muted);">No matching articles found.</div>';
     } else {
+      if (visible.length === 1) {
+        grid.style.gridTemplateColumns = "minmax(0, 560px)";
+        grid.style.justifyContent = "center";
+      } else {
+        grid.style.gridTemplateColumns = "";
+        grid.style.justifyContent = "";
+      }
       grid.innerHTML = visible
         .map(function (post) {
           const cover = resolveBlogCover(post);
