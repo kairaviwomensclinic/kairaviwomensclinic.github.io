@@ -5,7 +5,7 @@ window.KAIRAVI_CLINIC = {
   name: "Kairavi Women's Clinic",
   shortName: "Kairavi",
   tagline: "Compassionate care for women, at every stage of life.",
-  siteUrl: "https://kairaviwomensclinic.github.io/myclinic",
+  siteUrl: "https://kairaviwomensclinic.github.io",
   phoneDisplay: "+91 73586 79920",
   phoneRaw: "+917358679920",
   whatsapp: "917358679920",
