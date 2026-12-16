@@ -883,6 +883,87 @@ button, input, select { font-family: inherit; }
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
 }
+.blog-grid.cols-1 {
+  grid-template-columns: minmax(0, 560px);
+  justify-content: center;
+}
+.blog-grid.cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 480px));
+  justify-content: center;
+}
+
+.blog-callout {
+  border-radius: 14px;
+  padding: 18px 20px;
+  border: 1px solid var(--line);
+  margin-top: 10px;
+}
+.blog-callout h4 { font-size: 18px; margin-bottom: 8px; color: var(--ink); }
+.blog-callout p { margin-bottom: 6px; }
+
+.myth-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.myth-card {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 18px 20px;
+  background: #fff;
+  box-shadow: var(--shadow-sm);
+}
+
+.myth-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.myth-num {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--rose) 0%, var(--rose-deep) 100%);
+  color: #fff;
+  font-weight: 800;
+  font-size: 13px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.myth-badge {
+  background: var(--rose-soft);
+  color: var(--rose-deep);
+  border-radius: 10px;
+  padding: 6px 12px;
+  font-weight: 700;
+  font-size: 14.5px;
+  line-height: 1.4;
+}
+
+.fact-line {
+  background: var(--teal-soft);
+  color: #115e59;
+  border-radius: 10px;
+  padding: 8px 12px;
+  font-size: 14.5px;
+  margin-bottom: 10px;
+}
+
+.myth-tip {
+  background: var(--amber-soft);
+  color: #78350f;
+  border-radius: 10px;
+  padding: 8px 12px;
+  font-size: 13.5px;
+  margin-top: 8px;
+}
 
 .blog-card {
   background: #fff;
@@ -1118,7 +1199,7 @@ button, input, select { font-family: inherit; }
 
 @media (max-width: 640px) {
   .section { padding: 52px 0; }
-  .stage-grid, .services-grid, .blog-grid, .form-grid, .edd-stats, .contact-cards, .footer-grid {
+  .stage-grid, .services-grid, .blog-grid, .blog-grid.cols-1, .blog-grid.cols-2, .form-grid, .edd-stats, .contact-cards, .footer-grid {
     grid-template-columns: 1fr;
   }
   .hero-highlights { grid-template-columns: 1fr; }
