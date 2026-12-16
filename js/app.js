@@ -486,6 +486,21 @@
       const blogBtn = e.target.closest("[data-open-blog]");
       if (blogBtn) {
         window.openBlogBySlug(blogBtn.getAttribute("data-open-blog"));
+        return;
+      }
+      const shareBtn = e.target.closest("[data-share-blog]");
+      if (shareBtn) {
+        const slug = shareBtn.getAttribute("data-share-blog");
+        const shareUrl = clinic.siteUrl.replace(/\/$/, "") + "/blog/" + slug + "/";
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(shareUrl).then(function () {
+            const orig = shareBtn.textContent;
+            shareBtn.textContent = "✓ Copied!";
+            setTimeout(function () { shareBtn.textContent = orig; }, 2000);
+          });
+        } else {
+          window.prompt("Share this URL with your patients:", shareUrl);
+        }
       }
     });
   }
@@ -686,11 +701,11 @@
                   '<span class="pill theme-' + escapeHtml(cat.theme) + '">' + escapeHtml(cat.label) + "</span>" +
                   '<span class="blog-meta" style="margin:0;">' + escapeHtml(post.readingTime) + "</span>" +
                 "</div>" +
-                "<h3>" + escapeHtml(post.title) + "</h3>" +
+                "<h3><a href=\"blog/" + escapeHtml(post.slug) + "/\">" + escapeHtml(post.title) + "</a></h3>" +
                 "<p>" + escapeHtml(post.excerpt) + "</p>" +
                 '<div class="service-footer">' +
-                  '<button type="button" class="read-link" data-open-blog="' + escapeHtml(post.slug) + '">Read Article →</button>' +
-                  '<span style="font-size:12px;color:var(--ink-muted);">' + escapeHtml(post.author) + "</span>" +
+                  '<a href="blog/' + escapeHtml(post.slug) + '/" class="read-link">Read Article →</a>' +
+                  '<button type="button" class="share-btn" data-share-blog="' + escapeHtml(post.slug) + '" style="padding:5px 11px;font-size:12px;">🔗 Copy Share URL</button>' +
                 "</div>" +
               "</div>" +
             "</article>"
