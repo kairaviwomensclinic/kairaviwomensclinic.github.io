@@ -45,6 +45,9 @@
   }
 
   function classifyBlogPost(post) {
+    if (post.categoryLabel && post.categoryTheme) {
+      return { key: "wellness", label: post.categoryLabel, theme: post.categoryTheme };
+    }
     const s = (post.slug + " " + post.title).toLowerCase();
     if (
       s.includes("pregnan") ||
@@ -379,7 +382,63 @@
         const bullets = sec.bullets && sec.bullets.length
           ? "<ul>" + sec.bullets.map(function (b) { return "<li>" + escapeHtml(b) + "</li>"; }).join("") + "</ul>"
           : "";
-        return '<div class="modal-section">' + heading + paras + bullets + "</div>";
+
+        let calloutHtml = "";
+        if (sec.callout) {
+          const cTheme = sec.callout.theme || "teal";
+          const cParas = (sec.callout.paragraphs || []).map(function (p) { return "<p>" + escapeHtml(p) + "</p>"; }).join("");
+          const cBullets = sec.callout.bullets && sec.callout.bullets.length
+            ? '<ul class="check-list" style="list-style:none;padding:0;margin-top:8px;">' +
+              sec.callout.bullets.map(function (b) { return "<li>" + escapeHtml(b) + "</li>"; }).join("") +
+              "</ul>"
+            : "";
+          calloutHtml =
+            '<div class="blog-callout theme-' + escapeHtml(cTheme) + '">' +
+              (sec.callout.title ? "<h4>" + escapeHtml(sec.callout.title) + "</h4>" : "") +
+              cParas + cBullets +
+            "</div>";
+        }
+
+        let mythsHtml = "";
+        if (sec.mythCards && sec.mythCards.length) {
+          mythsHtml =
+            '<div class="myth-grid">' +
+            sec.mythCards
+              .map(function (m) {
+                return (
+                  '<article class="myth-card">' +
+                    '<div class="myth-head">' +
+                      '<span class="myth-num">' + escapeHtml(m.num) + "</span>" +
+                      '<div class="myth-badge">Myth: ' + escapeHtml(m.myth) + "</div>" +
+                    "</div>" +
+                    '<div class="fact-line"><strong>Fact:</strong> ' + escapeHtml(m.fact) + "</div>" +
+                    "<p>" + escapeHtml(m.body) + "</p>" +
+                    (m.tip ? '<div class="myth-tip">💡 <strong>Clinic tip:</strong> ' + escapeHtml(m.tip) + "</div>" : "") +
+                  "</article>"
+                );
+              })
+              .join("") +
+            "</div>";
+        }
+
+        let quizHtml = "";
+        if (sec.quiz && sec.quiz.length) {
+          quizHtml =
+            '<div style="margin-top:12px;">' +
+            sec.quiz
+              .map(function (q) {
+                return (
+                  '<details class="faq-item">' +
+                    "<summary>" + escapeHtml(q.question) + '<span class="faq-plus">+</span></summary>' +
+                    '<div class="faq-answer">' + escapeHtml(q.answer) + "</div>" +
+                  "</details>"
+                );
+              })
+              .join("") +
+            "</div>";
+        }
+
+        return '<div class="modal-section">' + heading + paras + bullets + calloutHtml + mythsHtml + quizHtml + "</div>";
       })
       .join("");
 
@@ -609,18 +668,12 @@
     const limit = showAllBlog || blogQuery.trim() || activeBlogCat !== "all" ? filtered.length : 6;
     const visible = filtered.slice(0, limit);
 
+    grid.classList.remove("cols-1", "cols-2");
     if (!visible.length) {
-      grid.style.gridTemplateColumns = "";
-      grid.style.justifyContent = "";
       grid.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:36px;color:var(--ink-muted);">No matching articles found.</div>';
     } else {
-      if (visible.length === 1) {
-        grid.style.gridTemplateColumns = "minmax(0, 560px)";
-        grid.style.justifyContent = "center";
-      } else {
-        grid.style.gridTemplateColumns = "";
-        grid.style.justifyContent = "";
-      }
+      if (visible.length === 1) grid.classList.add("cols-1");
+      else if (visible.length === 2) grid.classList.add("cols-2");
       grid.innerHTML = visible
         .map(function (post) {
           const cover = resolveBlogCover(post);
