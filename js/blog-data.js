@@ -1,4 +1,221 @@
-﻿window.KAIRAVI_BLOG = [
+window.KAIRAVI_BLOG = [
+  {
+    slug: "womens-health-checkup-guide-every-decade",
+    title: "6 in 10 Eligible Indian Women Haven't Had Cervical Screening: Your Check-Up Guide for Every Decade",
+    date: "2026-12-22",
+    dateDisplay: "22 December 2026",
+    author: "Dr. Santhalakshmi S",
+    readingTime: "7 min read",
+    categoryLabel: "Preventive Care",
+    categoryTheme: "teal",
+    excerpt:
+      "What to check in your 20s, 30s, 40s, and 50+, how India's national screening programme works, and why feeling completely healthy is the best time to get screened.",
+    cover: {
+      src: "images/blog/health-checkup-decades.jpg",
+      alt: "Four Indian women representing preventive health check-ups across their 20s, 30s, 40s, and 50s+"
+    },
+    content: [
+      {
+        heading: "1 · Wednesday evening in the clinic waiting room",
+        paragraphs: [
+          "It is 6:40 PM on a Wednesday. Three women are sitting in the waiting room.",
+          "The first is 24. Her periods have been irregular for a year—she came only because her friend insisted. The second is 38. She feels exhausted all day and blamed 'work stress'; it has been two or three years since her last check-up. The third is 52, visiting for hot flushes. She says, almost proudly, \"I haven't seen a doctor in 20 years. I was never ill.\"",
+          "These are illustrative examples rather than actual patients, yet you may recognise yourself or someone in your family in them. All three share one deeply rooted belief: medical tests are only needed when something hurts.",
+          "Preventive screening works differently. It looks for silent changes years before symptoms start—when treatment is simplest, gentlest, and most effective. According to Government of India figures published in July 2025, roughly 4 in 10 eligible women had been screened for cervical cancer—meaning about 6 in 10 had not. Knowing what to check in each decade helps change that story."
+        ]
+      },
+      {
+        heading: "2 · The 60-Second Cheat Sheet",
+        callout: {
+          theme: "teal",
+          title: "Preventive health at a glance — 20s to 50s+",
+          bullets: [
+            "Every age: Track blood pressure, weight, menstrual health, and anaemia symptoms (tiredness, heavy flow, breathlessness).",
+            "Your 20s: Map your menstrual baseline, check haemoglobin when indicated, practise breast awareness, and ask about HPV vaccination.",
+            "Your 30s: Start cervical cancer screening (VIA every 5 years under India's programme or HPV DNA testing where available), clinical breast exams, and annual BP & blood sugar checks.",
+            "Your 40s: Stay regular with cervical screening, discuss breast imaging based on personal risk, and evaluate perimenopausal or heavy bleeding changes early.",
+            "Your 50s & beyond: Continue cervical screening until the advised stopping age, discuss mammography and bone density (DXA) scans, and never ignore any bleeding after menopause."
+          ]
+        }
+      },
+      {
+        heading: "3 · The Basics Every Adult Woman Needs (Every Decade)",
+        callout: {
+          theme: "sky",
+          title: "Four baseline checks that matter throughout adult life",
+          bullets: [
+            "Blood Pressure: Regular checks catch 'silent' hypertension before it strains your heart, kidneys, or future pregnancy.",
+            "Blood Sugar: Testing depends on age and personal risk; India's national programme includes annual screening from age 30.",
+            "Haemoglobin (Anaemia Check): Crucial whenever periods are heavy, energy feels persistently low, or you are pregnant or planning conception.",
+            "Oral Health Check: Included in India's population-based screening programme for eligible adults from age 30."
+          ]
+        }
+      },
+      {
+        heading: "4 · Your Health Checklist, Decade by Decade",
+        decadeCards: [
+          {
+            badge: "Your 20s · Build Your Health Baseline",
+            theme: "emerald",
+            title: "🌱 Know your body's normal & protect early",
+            subtitle: "Your 20s are the ideal time to learn your cycle rhythm and build preventive habits that protect fertility and long-term health.",
+            items: [
+              { label: "Haemoglobin & Iron", detail: "Check if you have heavy periods, persistent fatigue, dizziness, or hair thinning." },
+              { label: "Menstrual Cycle Tracking", detail: "Log start dates, duration, and flow. Persistent gaps (>35–38 days) or heavy clots deserve a calm check." },
+              { label: "Breast Awareness", detail: "Know how your breasts normally look and feel; seek review promptly for any new lump, skin dimpling, or unusual nipple discharge." },
+              { label: "HPV Vaccination", detail: "Protects against strains causing most cervical cancers. India launched a free campaign for 14-year-old girls in February 2026; young women outside that age group can discuss vaccination with their gynaecologist." },
+              { label: "Pre-Pregnancy Planning", detail: "If planning a baby, book a preconception check for folic acid, rubella immunity, thyroid, and haemoglobin." }
+            ],
+            misconception: {
+              myth: "I'm young and unmarried/not pregnant, so I don't need a gynaecologist.",
+              truth: "You never have to wait for pregnancy or a crisis. Period problems, PCOS, contraception advice, and preventive vaccines are all valid reasons to visit."
+            }
+          },
+          {
+            badge: "Your 30s · Screening Becomes Central",
+            theme: "teal",
+            title: "🌿 Begin routine cancer & metabolic screening",
+            subtitle: "This is the decade when India's national preventive screening schedule officially begins—even when you feel 100% healthy.",
+            items: [
+              { label: "Cervical Cancer Screening", detail: "India's national programme offers VIA (visual inspection with acetic acid) to eligible women aged 30–65, generally once every 5 years." },
+              { label: "Clinical Breast Examination", detail: "Included in the national programme for women aged 30–65." },
+              { label: "Annual BP & Blood Sugar", detail: "Included yearly from age 30 in India's population screening framework, catching silent metabolic shifts early." },
+              { label: "Haemoglobin & Thyroid", detail: "Check if experiencing heavy menstrual flow, unexplained tiredness, weight shifts, or planning/recovering from pregnancy." }
+            ],
+            note: "WHO recommends HPV DNA testing as the preferred primary cervical screening method where available, while India's public programme commonly uses VIA. Ask your doctor which option suits you best.",
+            misconception: {
+              myth: "I feel completely fine, so I can skip cervical screening.",
+              truth: "Precancerous cervical cell changes almost never cause pain or bleeding early on. Screening exists specifically to find and treat them before cancer ever develops."
+            }
+          },
+          {
+            badge: "Your 40s · Watch Changing Hormones & Cycles",
+            theme: "rose",
+            title: "🌸 Navigate perimenopause & metabolic shifts early",
+            subtitle: "Your 40s often bring subtle changes in cycle spacing, heavier flow, sleep quality, and metabolism.",
+            items: [
+              { label: "Continue Cervical Screening", detail: "Stay on schedule throughout your 40s—consistency matters more than a single test years ago." },
+              { label: "Breast Health & Imaging", detail: "Alongside clinical breast exams, discuss whether mammography or ultrasound is appropriate based on your age, symptoms, and family history." },
+              { label: "Perimenopause Evaluation", detail: "Irregular cycles, hot flushes, or sudden heavy/prolonged bleeding should be assessed rather than brushed off as 'just age.'" },
+              { label: "Blood Pressure, Sugar & Lipids", detail: "Regular monitoring helps protect heart health during hormonal transition." },
+              { label: "Anaemia Check", detail: "Heavier perimenopausal bleeding (or fibroids/adenomyosis) frequently depletes iron stores." }
+            ],
+            misconception: {
+              myth: "Nobody in my family had breast cancer, so I'm completely safe.",
+              truth: "Family history raises risk, but many women diagnosed with breast cancer have no known family history at all—routine awareness and age-appropriate checks still matter."
+            }
+          },
+          {
+            badge: "Your 50s & Beyond · Protect Long-Term Vitality",
+            theme: "plum",
+            title: "🌺 Menopause care, bone strength & continued screening",
+            subtitle: "Women's healthcare does not end after periods stop—this stage deserves attentive care for comfort, mobility, and heart & bone health.",
+            items: [
+              { label: "Cervical Screening Until Stopping Age", detail: "Continue as scheduled; when to safely stop depends on prior normal results, risk factors, and clinical guidelines." },
+              { label: "Breast Screening (Mammography)", detail: "Discuss regular mammography intervals based on personal risk and local medical guidance." },
+              { label: "Bone Density Scan (DXA)", detail: "Generally recommended for women aged 65+ and for younger postmenopausal women with risk factors (early menopause, low body weight, steroid use, or fracture history)." },
+              { label: "BP, Blood Sugar & Heart Health", detail: "Postmenopausal hormone shifts make blood pressure and glucose monitoring especially valuable." },
+              { label: "Menopause Comfort & Pelvic Care", detail: "Safe, effective help exists for hot flushes, sleep trouble, vaginal dryness, and urinary symptoms—you don't have to suffer quietly." }
+            ],
+            note: "Important: ANY vaginal bleeding or spotting after menopause should be evaluated promptly—never wait for your next annual check-up.",
+            misconception: {
+              myth: "I'm past childbearing years, so I no longer need a gynaecologist.",
+              truth: "Menopause symptoms, bone health, pelvic floor support, and cancer screening make regular gynaecology visits just as valuable in your 50s, 60s, and beyond."
+            }
+          }
+        ]
+      },
+      {
+        heading: "5 · India's Screening Programme vs. Your Personal Plan",
+        callout: {
+          theme: "amber",
+          title: "Population guidelines are a floor, not a ceiling",
+          paragraphs: [
+            "India's Ayushman Arogya Mandir population screening framework gives millions of women access to core checks—but individual care may call for earlier or extra tests if you have:"
+          ],
+          bullets: [
+            "A family history of breast, ovarian, uterine, or colon cancer",
+            "Previous abnormal Pap/VIA/HPV results or breast biopsies",
+            "Diabetes, high blood pressure, PCOS, or thyroid conditions",
+            "Persistent or unexplained symptoms at ANY age (diagnostic testing is never restricted by screening age cut-offs)"
+          ]
+        }
+      },
+      {
+        heading: "6 · Your Master Health Check-Up Reference Table",
+        checkTable: [
+          { check: "Blood Pressure", when: "Regularly at every age; annually from age 30 in India's programme" },
+          { check: "Blood Sugar", when: "Based on individual risk; annually from age 30 in India's programme" },
+          { check: "Haemoglobin (Anaemia)", when: "Whenever heavy periods, fatigue, pallor, or pregnancy apply" },
+          { check: "Cervical Screening (VIA / HPV)", when: "From age 30–65 (every 5 years for VIA; follow doctor's schedule for HPV)" },
+          { check: "Clinical Breast Examination", when: "Included in India's national programme from ages 30–65" },
+          { check: "Mammography", when: "Discuss personal suitability, especially from age 40–50+" },
+          { check: "Oral Examination", when: "Included in India's national programme from age 30" },
+          { check: "Bone Density (DXA)", when: "Age 65+, or earlier after menopause when risk factors exist" }
+        ]
+      },
+      {
+        heading: "7 · Red Flags at Any Age",
+        redFlagBox: {
+          title: "⚠️ Symptoms that should never wait for a routine check-up",
+          intro: "Seek timely medical evaluation at any age if you notice:",
+          bullets: [
+            "A new breast lump, thickening, skin dimpling, or unusual nipple discharge",
+            "Bleeding between periods, after intercourse, or ANY bleeding after menopause",
+            "Persistent pelvic or lower abdominal pain or bloating",
+            "Unusual or foul-smelling vaginal discharge that persists",
+            "Very heavy menstrual bleeding (soaking pads hourly or passing large clots)"
+          ],
+          closing: "These symptoms do not automatically mean cancer or serious disease—most have benign, treatable causes—but checking early gives you clarity and peace of mind."
+        }
+      },
+      {
+        heading: "8 · Test Yourself: 5 Quick Check-Up Questions",
+        paragraphs: [
+          "Tap any question below to check your answer:"
+        ],
+        quiz: [
+          {
+            question: "1. At what age does India's national programme start cervical cancer screening?",
+            answer: "At age 30, using VIA for eligible women, generally once every five years until age 65 (or as advised with HPV testing)."
+          },
+          {
+            question: "2. Does having no family history guarantee you won't get breast cancer?",
+            answer: "No. While family history increases risk, many women diagnosed with breast cancer have no known family history."
+          },
+          {
+            question: "3. Which simple blood test checks for anaemia?",
+            answer: "A haemoglobin test (often paired with iron studies like serum ferritin when needed)."
+          },
+          {
+            question: "4. Who should ask their doctor about bone density (DXA) screening?",
+            answer: "Women aged 65 and older, and younger postmenopausal women with risk factors."
+          },
+          {
+            question: "5. Can you skip screening if you feel completely energetic and healthy?",
+            answer: "No! Screening is specifically designed for healthy-feeling people to catch silent changes early before symptoms appear."
+          }
+        ]
+      },
+      {
+        heading: "9 · A reassuring note from Kairavi Women's Clinic",
+        paragraphs: [
+          "Screening isn't about looking for trouble—it is about giving yourself the calm reassurance of staying one step ahead.",
+          "You don't have to memorise every test or age cut-off. Simply bring this checklist—or any older lab reports—to Kairavi Women's Clinic in Kelambakkam (Mon–Sat, 6:00 PM – 9:00 PM; Call / WhatsApp +91 73586 79920; email kairaviwomensclinic@gmail.com), and Dr. Santhalakshmi S will map out only the checks you truly need in plain language."
+        ]
+      }
+    ],
+    sources: [
+      { title: "Ministry of Health & Family Welfare (GoI) — Cervical cancer screening under Ayushman Arogya Mandirs (July 2025)", url: "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2148754" },
+      { title: "Government of India — Ayushman Arogya Mandir NCD & Screening Training Module (PDF)", url: "https://aam.mohfw.gov.in/download/document/829bf86e304132dfae9962855c57dcd8.pdf" },
+      { title: "Government of India — National HPV Vaccination Campaign (Feb 2026)", url: "https://pib.gov.in/PressReleasePage.aspx?PRID=2234009" },
+      { title: "WHO — Recommendations for screening & treatment to prevent cervical cancer", url: "https://www.who.int/news/item/06-07-2021-new-recommendations-for-screening-and-treatment-to-prevent-cervical-cancer" },
+      { title: "WHO — Anaemia Fact Sheet", url: "https://www.who.int/news-room/fact-sheets/detail/anaemia" },
+      { title: "WHO — Breast Cancer Fact Sheet", url: "https://www.who.int/news-room/fact-sheets/detail/breast-cancer" },
+      { title: "WHO — Position Paper on Mammography Screening", url: "https://www.who.int/publications/i/item/who-position-paper-on-mammography-screening" },
+      { title: "US Preventive Services Task Force — Osteoporosis Screening Recommendation", url: "https://uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening" }
+    ]
+  },
   {
     slug: "ten-myths-we-hear-in-clinic",
     title: "\"You Can't Get Pregnant During Your Period\" — 10 Clinic Myths vs. Medical Facts",
