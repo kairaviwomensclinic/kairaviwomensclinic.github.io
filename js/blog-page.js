@@ -92,7 +92,58 @@
           "</div>";
       }
 
-      return '<div class="modal-section">' + heading + paras + bullets + calloutHtml + mythsHtml + quizHtml + "</div>";
+      let decadesHtml = "";
+      if (sec.decadeCards && sec.decadeCards.length) {
+        decadesHtml =
+          '<div class="decade-grid">' +
+          sec.decadeCards
+            .map(function (d) {
+              const itemsHtml = (d.items || [])
+                .map(function (it) {
+                  return "<li><strong>" + escapeHtml(it.label) + ":</strong> " + escapeHtml(it.detail) + "</li>";
+                })
+                .join("");
+              return (
+                '<article class="decade-card" data-theme="' + escapeHtml(d.theme || "teal") + '">' +
+                  '<span class="pill theme-' + escapeHtml(d.theme || "teal") + '">' + escapeHtml(d.badge) + "</span>" +
+                  "<h4>" + escapeHtml(d.title) + "</h4>" +
+                  (d.subtitle ? '<p style="margin-top:6px;">' + escapeHtml(d.subtitle) + "</p>" : "") +
+                  '<ul class="decade-list">' + itemsHtml + "</ul>" +
+                  (d.note ? '<div class="decade-note">ℹ️ ' + escapeHtml(d.note) + "</div>" : "") +
+                  (d.misconception
+                    ? '<div class="decade-misconception"><strong>Common misconception — "' + escapeHtml(d.misconception.myth) + '":</strong> ' + escapeHtml(d.misconception.truth) + "</div>"
+                    : "") +
+                "</article>"
+              );
+            })
+            .join("") +
+          "</div>";
+      }
+
+      let tableHtml = "";
+      if (sec.checkTable && sec.checkTable.length) {
+        tableHtml =
+          '<div class="check-table-wrap"><table class="check-table"><thead><tr><th>Health Check</th><th>When to Discuss</th></tr></thead><tbody>' +
+          sec.checkTable
+            .map(function (row) {
+              return "<tr><td><strong>" + escapeHtml(row.check) + "</strong></td><td>" + escapeHtml(row.when) + "</td></tr>";
+            })
+            .join("") +
+          "</tbody></table></div>";
+      }
+
+      let redFlagHtml = "";
+      if (sec.redFlagBox) {
+        redFlagHtml =
+          '<div class="red-flag-box" style="margin-top:18px;">' +
+            "<h3>" + escapeHtml(sec.redFlagBox.title) + "</h3>" +
+            (sec.redFlagBox.intro ? '<p style="color:#7f1d1d;margin-top:6px;">' + escapeHtml(sec.redFlagBox.intro) + "</p>" : "") +
+            "<ul>" + (sec.redFlagBox.bullets || []).map(function (b) { return "<li>" + escapeHtml(b) + "</li>"; }).join("") + "</ul>" +
+            (sec.redFlagBox.closing ? '<p style="color:#7f1d1d;margin-top:10px;font-weight:600;">' + escapeHtml(sec.redFlagBox.closing) + "</p>" : "") +
+          "</div>";
+      }
+
+      return '<div class="modal-section">' + heading + paras + bullets + calloutHtml + mythsHtml + decadesHtml + tableHtml + redFlagHtml + quizHtml + "</div>";
     })
     .join("");
 
