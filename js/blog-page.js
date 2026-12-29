@@ -122,14 +122,29 @@
 
       let tableHtml = "";
       if (sec.checkTable && sec.checkTable.length) {
+        const col1 = (sec.tableHeaders && sec.tableHeaders[0]) || "Health Check";
+        const col2 = (sec.tableHeaders && sec.tableHeaders[1]) || "When to Discuss";
         tableHtml =
-          '<div class="check-table-wrap"><table class="check-table"><thead><tr><th>Health Check</th><th>When to Discuss</th></tr></thead><tbody>' +
+          '<div class="check-table-wrap"><table class="check-table"><thead><tr><th>' + escapeHtml(col1) + "</th><th>" + escapeHtml(col2) + "</th></tr></thead><tbody>" +
           sec.checkTable
             .map(function (row) {
               return "<tr><td><strong>" + escapeHtml(row.check) + "</strong></td><td>" + escapeHtml(row.when) + "</td></tr>";
             })
             .join("") +
           "</tbody></table></div>";
+      }
+
+      let doDontHtml = "";
+      if (sec.doDont) {
+        doDontHtml =
+          '<div class="do-dont-grid">' +
+            '<div class="do-box"><h4>✓ Do</h4><ul>' +
+              (sec.doDont.dos || []).map(function (d) { return "<li>" + escapeHtml(d) + "</li>"; }).join("") +
+            "</ul></div>" +
+            '<div class="dont-box"><h4>✕ Don\'t</h4><ul>' +
+              (sec.doDont.donts || []).map(function (d) { return "<li>" + escapeHtml(d) + "</li>"; }).join("") +
+            "</ul></div>" +
+          "</div>";
       }
 
       let redFlagHtml = "";
@@ -143,7 +158,7 @@
           "</div>";
       }
 
-      return '<div class="modal-section">' + heading + paras + bullets + calloutHtml + mythsHtml + decadesHtml + tableHtml + redFlagHtml + quizHtml + "</div>";
+      return '<div class="modal-section">' + heading + paras + bullets + calloutHtml + doDontHtml + mythsHtml + decadesHtml + tableHtml + redFlagHtml + quizHtml + "</div>";
     })
     .join("");
 
