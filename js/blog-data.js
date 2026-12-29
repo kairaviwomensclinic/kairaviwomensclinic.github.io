@@ -1,5 +1,297 @@
 window.KAIRAVI_BLOG = [
   {
+    slug: "period-health-for-teenage-girls-parents-guide",
+    title: "Period Health for Teenage Girls: A Guide for Parents",
+    date: "2026-12-24",
+    dateDisplay: "24 December 2026",
+    author: "Dr. Santhalakshmi S",
+    readingTime: "8 min read",
+    categoryLabel: "Parent Guide",
+    categoryTheme: "plum",
+    excerpt:
+      "What's normal in the teen years, how to start calm conversations at age 8–10, what to pack in her first-period school kit, Indian iron-rich foods, myths vs. facts, and when to call the doctor.",
+    cover: {
+      src: "images/blog/teen-period-guide.jpg",
+      alt: "Warm pastel illustration of an Indian mother and her teenage daughter having a supportive conversation"
+    },
+    content: [
+      {
+        heading: "1 · A milestone filled with pride—and questions",
+        paragraphs: [
+          "Your daughter's first period is a meaningful milestone, and for many parents it arrives with a mix of pride and quiet worry. Is this normal? Is it too early? Why are her cycles unpredictable? Are these cramps okay? And how do you even begin that conversation without making her feel awkward?",
+          "This parent guide walks through every question in plain, reassuring language—so you can support your daughter with warmth, science, and confidence."
+        ]
+      },
+      {
+        heading: "⏱ The 60-Second Parent Summary",
+        callout: {
+          theme: "plum",
+          title: "Six reassuring truths every parent should know",
+          bullets: [
+            "Most girls get their first period between 10 and 15 years—usually about 2 to 3 years after breast development begins.",
+            "Irregular cycles during the first 2 to 3 years are normal while her brain and ovaries learn to coordinate.",
+            "A typical teen cycle runs 21 to 45 days apart, with bleeding lasting 7 days or less.",
+            "Mild cramps are common, but pain that makes her miss school should be checked—not brushed off.",
+            "Every period uses up iron, and anaemia is common in Indian teenage girls—food and iron checks matter.",
+            "Start talking early and calmly so she knows she can come to you with any question."
+          ]
+        }
+      },
+      {
+        heading: "2 · What is happening inside her body?",
+        paragraphs: [
+          "A period is the body's healthy monthly reset. Each month the uterus builds a soft cushiony lining in case of pregnancy; when there is no pregnancy, that lining gently sheds as her period.",
+          "Two key hormones—oestrogen and progesterone—guide this rhythm. In early adolescence the communication between the brain and ovaries is still maturing, which is why early cycles can arrive early, late, light, heavy, or skip a month."
+        ],
+        tableHeaders: ["Cycle Phase", "What Happens in Her Body"],
+        checkTable: [
+          { check: "Period (Days 1–5 approx.)", when: "The uterine lining sheds. Mild cramps, tiredness, or low mood can appear." },
+          { check: "Before Ovulation", when: "Oestrogen rises steadily—energy, focus, and mood often feel brighter." },
+          { check: "Ovulation (Around Midway)", when: "An egg is released. Some teens notice mild one-sided twinges or clear discharge." },
+          { check: "Before the Next Period", when: "Hormones dip. Breast tenderness, bloating, acne, or mood swings (PMS) may show up." }
+        ]
+      },
+      {
+        heading: "3 · What is normal for teenagers—and what isn't?",
+        tableHeaders: ["Question", "Typical Range for Teenagers"],
+        checkTable: [
+          { check: "Age at first period", when: "Anywhere from 10 to 15 years (around 12 years is average)." },
+          { check: "Gap between periods", when: "21 to 45 days in the early years, gradually settling to 21–35 days as she grows." },
+          { check: "Length of bleeding", when: "2 to 7 days." },
+          { check: "Amount of flow", when: "Soaking a pad every 3 to 4 hours or less often (heaviest usually on Days 1–2)." },
+          { check: "Regularity", when: "Irregular spacing is normal during the first 2 to 3 years after menarche." },
+          { check: "Blood colour", when: "Bright red, dark red, or brownish flow are all normal variations." }
+        ]
+      },
+      {
+        callout: {
+          theme: "sky",
+          title: "📅 Helpful Habit: Start a simple period diary",
+          paragraphs: [
+            "Encourage her to mark Day 1 of every period on a wall calendar or phone app, along with a quick note on pain and flow. After 3 to 4 months, you'll both recognise her personal rhythm—and if you ever visit a doctor, that log is gold."
+          ]
+        }
+      },
+      {
+        heading: "4 · How to talk to your daughter (starting at age 8–10)",
+        paragraphs: [
+          "Girls who learn what to expect before puberty feel far calmer when their first period arrives. Think of it as small, open chats over time rather than one intimidating 'big talk.'"
+        ],
+        doDont: {
+          dos: [
+            "Use accurate, matter-of-fact words: periods, uterus, vagina—avoid secretive nicknames.",
+            "Frame periods as a healthy, proud sign of growing up, never shameful or 'dirty.'",
+            "Talk in relaxed everyday moments rather than waiting for a crisis.",
+            "Walk through school logistics: where to keep pads, asking a teacher, handling a stain.",
+            "Include fathers and brothers openly—boys raised with facts are kinder and more respectful."
+          ],
+          donts: [
+            "Don't whisper 'don't tell anyone' or treat menstruation as a hidden secret.",
+            "Don't dismiss severe pain with 'everyone suffers through it'—help is available.",
+            "Don't impose fear-based restrictions (kitchen, temple, pickles) without medical truth.",
+            "Don't compare her cycle timeline or flow with sisters, cousins, or classmates."
+          ]
+        }
+      },
+      {
+        callout: {
+          theme: "plum",
+          title: "💬 Easy conversation starters for parents",
+          bullets: [
+            "\"Have any friends at school talked about periods? What have you heard?\"",
+            "\"When I got my first period, I felt a bit surprised—would you like to know what happens and how easy it is to manage?\"",
+            "\"If you ever feel pain, get a stain, or feel worried about anything, tell me anytime—I will never be upset.\""
+          ]
+        }
+      },
+      {
+        heading: "5 · Pack her First-Period School Kit & Hygiene Basics",
+        callout: {
+          theme: "amber",
+          title: "🎒 Keep a small pouch tucked inside her school bag before menarche",
+          bullets: [
+            "2 to 3 regular-size sanitary pads in a discreet zip pouch",
+            "1 spare pair of underwear inside a sealed zip bag",
+            "Small paper bags or disposal covers for wrapping used pads",
+            "A travel pack of tissues or unscented wet wipes",
+            "A reassuring note from you: \"Tell your teacher or school nurse—you are never in trouble.\""
+          ]
+        },
+        paragraphs: [
+          "Simple hygiene habits keep her comfortable and infection-free:"
+        ],
+        bullets: [
+          "Change pads every 4 to 6 hours even on light days (and sooner when flow is heavy).",
+          "Wash only the outer genital area with plain water—never douche or use scented soaps/sprays (the vagina cleans itself naturally).",
+          "If using reusable cloth pads, wash thoroughly with soap, dry completely in direct sunlight, and store dry.",
+          "Always wash hands before and after changing; wrap used disposable pads and bin them—never flush.",
+          "Period underwear and menstrual cups are safe options once she feels comfortable, though most teens start with pads."
+        ]
+      },
+      {
+        heading: "6 · Period pain: what helps—and when pain isn't normal",
+        paragraphs: [
+          "Mild to moderate cramping on Days 1–2 happens because of natural chemicals called prostaglandins that help the uterus contract. Comfort measures that genuinely help include a warm water bottle or heating pad, rest, warm showers, gentle stretching, good hydration, light meals, cutting down caffeine, and regular physical activity across the month. Only give pain-relief medicines on a doctor's advice at the right dose for her age and weight."
+        ],
+        redFlagBox: {
+          title: "⚠️ Pain that should NOT be ignored",
+          intro: "Book a gynaecology check-up if your daughter has:",
+          bullets: [
+            "Pain so strong that she misses school, sports, or daily activities every month",
+            "Cramps that don't ease with rest or doctor-recommended medicine",
+            "Pain starting days before bleeding or lingering well after her period ends",
+            "Pain accompanied by vomiting, fainting, dizziness, or fever"
+          ],
+          closing: "Persistent severe cramps can point to treatable conditions like endometriosis—early evaluation prevents years of unnecessary suffering."
+        }
+      },
+      {
+        heading: "7 · Food, Iron & Energy (Indian Kitchen Guide)",
+        paragraphs: [
+          "Monthly bleeding uses up iron stores. Many Indian teenage girls run low on iron—leading to tiredness, pale skin, poor concentration in class, dizziness, hair fall, and breathlessness. Building iron-smart meals now protects her energy for life."
+        ],
+        tableHeaders: ["Key Nutrient", "Everyday Indian Sources"],
+        checkTable: [
+          { check: "Iron", when: "Keerai (spinach, drumstick leaves), ragi, dates, raisins, jaggery, beetroot, pomegranate, legumes/chana, eggs, fish, chicken" },
+          { check: "Vitamin C (Boosts Iron)", when: "Lemon, amla, guava, orange, tomato—serve fresh alongside iron-rich meals!" },
+          { check: "Calcium", when: "Milk, curd, buttermilk, ragi, sesame seeds (ellu/til), paneer, small fish with bones" },
+          { check: "Protein", when: "Dal, sprouts, sundal, eggs, paneer, fish, chicken, nuts & seeds" },
+          { check: "Hydration", when: "6–8 glasses of water daily (more in Chennai heat and during periods)" }
+        ]
+      },
+      {
+        callout: {
+          theme: "emerald",
+          title: "🥗 Good to know for Indian parents",
+          bullets: [
+            "Keep tea and coffee away from meal times—tannins block iron absorption from food.",
+            "Ask her school about India's Weekly Iron and Folic Acid Supplementation (WIFS) programme offering free weekly tablets for adolescent girls.",
+            "Discourage crash diets or skipping meals—rapid weight loss or under-eating can halt periods altogether.",
+            "If she looks pale or tires easily, ask Dr. Santhalakshmi about a simple haemoglobin blood test."
+          ]
+        }
+      },
+      {
+        heading: "8 · Seven Common Teen Period Myths vs. Medical Facts",
+        mythCards: [
+          {
+            num: "01",
+            myth: "\"She shouldn't enter the kitchen or temple during her period.\"",
+            fact: "A period is a healthy natural body process—not impurity.",
+            body: "Menstruation is normal biology. Health gives no medical reason to exclude a girl from family spaces, celebrations, or daily life.",
+            tip: "Keeping home supportive removes shame and builds lifelong confidence."
+          },
+          {
+            num: "02",
+            myth: "\"She must not bathe or wash her hair during periods.\"",
+            fact: "Bathing and hair-washing are completely safe—and helpful!",
+            body: "Daily bathing keeps skin fresh and clean during menstruation. In fact, a warm shower or bath often relaxes cramped pelvic muscles.",
+            tip: "Encourage comfortable warm baths rather than skipping hygiene."
+          },
+          {
+            num: "03",
+            myth: "\"Exercise, PT, or sports are harmful during periods.\"",
+            fact: "Light to moderate exercise actually eases cramps and lifts mood.",
+            body: "Movement releases natural endorphins that counteract cramps and bloating. With a comfortable pad or period underwear, she can run, play, and stay active.",
+            tip: "Let her listen to her energy levels—gentle movement helps more than strict bed rest."
+          },
+          {
+            num: "04",
+            myth: "\"Sour foods like curd, lemon, or pickles stop the flow.\"",
+            fact: "No everyday food stops or starts a menstrual period.",
+            body: "Curd provides helpful calcium and gut probiotics, and lemon/amla provide Vitamin C that helps absorb iron! Normal balanced meals are encouraged.",
+            tip: "Avoid restricting healthy staples unless she personally has an upset stomach."
+          },
+          {
+            num: "05",
+            myth: "\"Irregular teen periods mean she can never have children later.\"",
+            fact: "Irregular spacing is normal in the first 2–3 years—and persistent causes are treatable.",
+            body: "Immature hormone feedback takes time to settle. Even if an underlying issue like PCOS or thyroid imbalance is found later, early lifestyle and medical guidance works wonderfully.",
+            tip: "Track her cycle dates calmly instead of jumping to frightening conclusions."
+          },
+          {
+            num: "06",
+            myth: "\"Using a pad, tampon, or cup affects virginity.\"",
+            fact: "Virginity is not a medical diagnosis—period products protect health and dignity.",
+            body: "Sanitary pads, menstrual cups, and sports never diminish a girl's health, future, or worth. Every teen should choose whichever hygienic option feels comfortable for her.",
+            tip: "Let comfort and hygiene—not stigma—guide her product choice."
+          },
+          {
+            num: "07",
+            myth: "\"Painful periods are normal—just bear it until marriage.\"",
+            fact: "Mild cramps are common; severe or worsening pain deserves care now.",
+            body: "Waiting for marriage does not cure endometriosis, fibroids, or hormonal issues—and ignoring pain robs teens of school days and wellbeing.",
+            tip: "If pain interrupts school or sleep, book a gentle consultation early."
+          }
+        ]
+      },
+      {
+        heading: "9 · When to Book a Doctor Visit (and Common Parent Mistakes)",
+        callout: {
+          theme: "sky",
+          title: "🩺 Book an evaluation with Dr. Santhalakshmi S if you notice:",
+          bullets: [
+            "No period by age 15, OR no breast development by age 13 (or period starting before age 8)",
+            "Periods that stop for more than 3 months after previously starting regularly",
+            "Cycles consistently shorter than 21 days or longer than 45 days",
+            "Bleeding lasting longer than 7 days, or soaking a pad every 1–2 hours / passing large clots / waking repeatedly at night to change",
+            "Severe pain disrupting school or daily activities",
+            "Signs of anaemia (pale skin, constant fatigue, dizziness, breathlessness)",
+            "Irregular periods alongside excess facial/body hair, severe acne, or rapid weight gain",
+            "Foul-smelling discharge, itching, burning, or fever during periods",
+            "Cycles still very irregular 3 years after her first period"
+          ]
+        },
+        redFlagBox: {
+          title: "🚨 Seek Emergency Hospital Care Immediately If:",
+          intro: "Do not wait for a routine evening clinic slot if your daughter has:",
+          bullets: [
+            "Very heavy bleeding accompanied by dizziness, fainting, racing heartbeat, or severe weakness",
+            "Severe lower abdominal pain accompanied by high fever or persistent vomiting"
+          ]
+        },
+        paragraphs: [
+          "Five common mistakes parents can avoid: (1) Waiting 'until after marriage' to treat pain or irregular cycles; (2) Assuming every irregular teen period is PCOS—or ignoring it completely; (3) Giving period-delaying hormone tablets for exams or family functions without a doctor's advice; (4) Making her feel guilty when asking for pads or rest; and (5) Skipping age-appropriate talks on body boundaries, consent, and personal safety."
+        ]
+      },
+      {
+        heading: "10 · Quick Parent FAQ (Tap to Reveal Answers)",
+        quiz: [
+          {
+            question: "1. Her period arrived before age 8, or hasn't started by age 15. Should we check?",
+            answer: "Yes—please schedule a gentle evaluation in either case so we can check her growth and hormone development calmly."
+          },
+          {
+            question: "2. Can she swim, run, or play sports during her period?",
+            answer: "Yes! With a comfortable pad (for land sports), period swimwear/cup (if comfortable), or good support, physical activity is healthy and often reduces cramps."
+          },
+          {
+            question: "3. Does a teenager need an internal examination at her first gynaecology visit?",
+            answer: "Almost never. Teen consultations focus on talking calmly, reviewing her period diary, checking height/weight/BP or an external tummy check or ultrasound if needed—and a parent can stay right beside her."
+          },
+          {
+            question: "4. Is it safe to give hormone tablets to delay her period for exams or a wedding?",
+            answer: "Never use period-delaying tablets without a doctor's assessment. They alter hormones and can trigger side effects or irregular bleeding—always ask first."
+          }
+        ]
+      },
+      {
+        heading: "11 · Gentle, confidential care for teenage girls & parents",
+        paragraphs: [
+          "Dr. Santhalakshmi S offers calm, private, and judgement-free consultations for adolescents and their parents at Kairavi Women's Clinic, Kelambakkam (Mon–Sat, 6:00 PM – 9:00 PM; Call / WhatsApp +91 73586 79920). Next in our series: Irregular periods—when it's normal and when to get checked."
+        ]
+      }
+    ],
+    sources: [
+      { title: "ACOG Committee Opinion No. 651 — Menstruation in Girls and Adolescents: Using the Menstrual Cycle as a Vital Sign (PubMed)", url: "https://pubmed.ncbi.nlm.nih.gov/26595586/" },
+      { title: "HealthyChildren.org (American Academy of Pediatrics) — Menstrual Disorders & Teen Periods", url: "https://www.healthychildren.org/" },
+      { title: "Ministry of Health & Family Welfare (NHM India) — Weekly Iron & Folic Acid Supplementation (WIFS) & Menstrual Hygiene", url: "https://nhm.gov.in/" },
+      { title: "WHO — Adolescent and Young Adult Health", url: "https://www.who.int/health-topics/adolescent-health" },
+      { title: "WHO — Anaemia Fact Sheet", url: "https://www.who.int/news-room/fact-sheets/detail/anaemia" },
+      { title: "NHS — Periods: What's Normal and When to See a GP", url: "https://www.nhs.uk/conditions/periods/" }
+    ]
+  },
+  {
     slug: "womens-health-checkup-guide-every-decade",
     title: "6 in 10 Eligible Indian Women Haven't Had Cervical Screening: Your Check-Up Guide for Every Decade",
     date: "2026-12-22",
