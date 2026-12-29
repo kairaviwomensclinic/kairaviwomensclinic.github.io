@@ -1056,6 +1056,54 @@ button, input, select { font-family: inherit; }
   background: var(--bg-soft);
 }
 
+.do-dont-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.do-box, .dont-box {
+  border-radius: 16px;
+  padding: 18px 20px;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-sm);
+}
+
+.do-box {
+  background: linear-gradient(180deg, #ecfdf5 0%, #ffffff 100%);
+  border-top: 4px solid var(--emerald);
+}
+
+.dont-box {
+  background: linear-gradient(180deg, #fff1f2 0%, #ffffff 100%);
+  border-top: 4px solid var(--rose);
+}
+
+.do-box h4 { color: #065f46; font-size: 18px; margin-bottom: 10px; }
+.dont-box h4 { color: #9f1239; font-size: 18px; margin-bottom: 10px; }
+
+.do-box ul, .dont-box ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.do-box li, .dont-box li {
+  display: flex;
+  gap: 9px;
+  padding: 6px 0;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+
+.do-box li::before { content: "✓"; color: var(--emerald); font-weight: 800; flex-shrink: 0; }
+.dont-box li::before { content: "✕"; color: var(--rose); font-weight: 800; flex-shrink: 0; }
+
+@media (max-width: 640px) {
+  .do-dont-grid { grid-template-columns: 1fr; }
+}
+
 .blog-card {
   background: #fff;
   border: 1px solid var(--line);
